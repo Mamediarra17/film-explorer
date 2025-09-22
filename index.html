@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorateur de Films</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+  <h1>🎬 Explorateur de Films</h1>
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Rechercher un film...">
+    <select id="yearFilter">
+      <option value="">Toutes les années</option>
+      <option value="2025">2025</option>
+      <option value="2024">2024</option>
+      <option value="2023">2023</option>
+    </select>
+    <button onclick="searchMovie()">🔍</button>
+  </div>
+</header>
+<main id="movieContainer"></main>
+<div id="pagination"></div>
+</body>
+</html>
